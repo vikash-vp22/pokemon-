@@ -1,0 +1,11 @@
+.search-wrapper{
+   
+    margin: 0 auto;
+}
+
+
+#pokemon-name-search{
+    width: 600%;
+    padding: 4px;
+    margin-top: 2rem;
+}

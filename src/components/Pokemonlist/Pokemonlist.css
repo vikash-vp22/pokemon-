@@ -1,0 +1,26 @@
+.pokemon-wrapper{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);  /* 4 per row */
+    gap: 20px;
+}
+.controls{
+    margin: 0 auto;
+}
+
+.controls button{
+    padding: 1rem;
+    margin: 1rem;
+    
+   
+    
+
+
+}
+
+.controls{
+     display: flex;
+    flex-direction: row;
+    margin-left: 12rem;
+    
+
+}

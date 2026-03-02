@@ -1,0 +1,19 @@
+.pokemon{
+    flex: 0 0 22%;
+    background: #f2f2f2;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    box-sizing: border-box;
+    font-style: italic;
+    
+}
+.pokemon:hover{
+    background-color: antiquewhite;
+}
+.pokemon-image{
+   
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+}
